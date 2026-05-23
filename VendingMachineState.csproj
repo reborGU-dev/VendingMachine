@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\coin.png" />
+    <None Remove="Assets\delivery.png" />
+    <None Remove="Assets\empty.png" />
+    <None Remove="Assets\idle.png" />
+    <None Remove="Assets\product.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\coin.png" />
+    <Resource Include="Assets\delivery.png" />
+    <Resource Include="Assets\empty.png" />
+    <Resource Include="Assets\idle.png" />
+    <Resource Include="Assets\product.png" />
+  </ItemGroup>
+
+</Project>

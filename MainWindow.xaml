@@ -1,0 +1,149 @@
+﻿<Window x:Class="VendingMachineState.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Máquina Expendedora"
+        Height="700"
+        Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#151515">
+
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- PANEL IZQUIERDO -->
+        <Border x:Name="LeftPanel"
+                Grid.Column="0"
+                Margin="20"
+                CornerRadius="20"
+                Background="#222">
+
+            <StackPanel Margin="20">
+
+                <TextBlock Text="ESTADO"
+                           FontSize="22"
+                           Foreground="White"
+                           FontWeight="Bold"/>
+
+                <TextBlock x:Name="txtEstado"
+                           FontSize="32"
+                           Margin="0,20,0,20"
+                           Foreground="LightGreen"/>
+
+                <Separator/>
+
+                <TextBlock Text="INVENTARIO"
+                           Margin="0,20,0,0"
+                           FontSize="22"
+                           Foreground="White"/>
+
+                <TextBlock x:Name="txtInventario"
+                           FontSize="28"
+                           Foreground="White"/>
+
+                <Separator Margin="0,20,0,20"/>
+
+                <TextBlock Text="HISTORIAL"
+                           FontSize="22"
+                           Foreground="White"/>
+
+                <ListBox x:Name="lstHistorial"
+                         Margin="0,20,0,0"
+                         Height="350"
+                         Background="#111"
+                         Foreground="White"
+                         BorderThickness="0"/>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- PANEL CENTRAL -->
+        <Grid Grid.Column="1">
+
+            <!-- CONTENEDOR -->
+            <Border x:Name="MachineBorder"
+                    Margin="20"
+                    Background="#202020"
+                    CornerRadius="20">
+
+                <Grid>
+
+                    <!-- IMAGEN MAQUINA -->
+                    <Image x:Name="imgMachine"
+                           Width="450"
+                           Height="450"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           RenderTransformOrigin="0.5,0.5">
+
+                        <Image.RenderTransform>
+
+                            <ScaleTransform x:Name="MachineScale"/>
+
+                        </Image.RenderTransform>
+
+                    </Image>
+
+                    <!-- PRODUCTO -->
+                    <Image x:Name="imgProduct"
+                           Width="100"
+                           Height="100"
+                           Visibility="Collapsed"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Top"
+                           Margin="0,120,0,0"
+                           Panel.ZIndex="10">
+
+                        <Image.RenderTransform>
+
+                            <TranslateTransform x:Name="ProductTransform"/>
+
+                        </Image.RenderTransform>
+
+                    </Image>
+
+                </Grid>
+
+            </Border>
+
+            <!-- BOTONES -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Bottom"
+                        Margin="0,0,0,40">
+
+                <Button x:Name="btnMoneda"
+                        Content="Insertar Moneda"
+                        Width="220"
+                        Height="60"
+                        Margin="10"
+                        FontSize="18"
+                        Click="InsertarMoneda_Click"/>
+
+                <Button x:Name="btnComprar"
+                        Content="Comprar"
+                        Width="220"
+                        Height="60"
+                        Margin="10"
+                        FontSize="18"
+                        Click="Comprar_Click"/>
+
+                <Button x:Name="btnCancelar"
+                        Content="Cancelar"
+                        Width="220"
+                        Height="60"
+                        Margin="10"
+                        FontSize="18"
+                        Click="Cancelar_Click"/>
+
+            </StackPanel>
+
+        </Grid>
+
+    </Grid>
+
+</Window>

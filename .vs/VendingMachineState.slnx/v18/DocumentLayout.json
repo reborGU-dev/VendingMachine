@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\models\\maquinaexpendedora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:models\\maquinaexpendedora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\states\\conmonedastate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:states\\conmonedastate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\states\\sinmonedastate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:states\\sinmonedastate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\states\\sininventariostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:states\\sininventariostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\states\\entregandostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:states\\entregandostate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\states\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:states\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\assets\\idle.png||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:assets\\idle.png||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|c:\\users\\thinkpad\\onedrive\\documentos\\7mo cuatri\\ec0160\\vendingmachinestate\\vendingmachinestate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2D45577C-50F9-4D84-94B6-5C9DAFF2AB9B}|VendingMachineState.csproj|solutionrelative:vendingmachinestate.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConMonedaState.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\ConMonedaState.cs",
+              "RelativeDocumentMoniker": "States\\ConMonedaState.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\ConMonedaState.cs",
+              "RelativeToolTip": "States\\ConMonedaState.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA/wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:29:29.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SinInventarioState.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\SinInventarioState.cs",
+              "RelativeDocumentMoniker": "States\\SinInventarioState.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\SinInventarioState.cs",
+              "RelativeToolTip": "States\\SinInventarioState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:30:40.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SinMonedaState.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\SinMonedaState.cs",
+              "RelativeDocumentMoniker": "States\\SinMonedaState.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\SinMonedaState.cs",
+              "RelativeToolTip": "States\\SinMonedaState.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:28:40.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MaquinaExpendedora.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\Models\\MaquinaExpendedora.cs",
+              "RelativeDocumentMoniker": "Models\\MaquinaExpendedora.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\Models\\MaquinaExpendedora.cs",
+              "RelativeToolTip": "Models\\MaquinaExpendedora.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:27:51.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:10:03.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EntregandoState.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\EntregandoState.cs",
+              "RelativeDocumentMoniker": "States\\EntregandoState.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\EntregandoState.cs",
+              "RelativeToolTip": "States\\EntregandoState.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:30:10.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IState.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\IState.cs",
+              "RelativeDocumentMoniker": "States\\IState.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\States\\IState.cs",
+              "RelativeToolTip": "States\\IState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:26:44.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-23T03:10:05.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "idle.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [640x640, 24 bits, PNG]",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\Assets\\idle.png",
+              "RelativeDocumentMoniker": "Assets\\idle.png",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\Assets\\idle.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [640x640, 24 bits, PNG]",
+              "RelativeToolTip": "Assets\\idle.png -  [Espa\u00F1ol (M\u00E9xico)] - PNG [640x640, 24 bits, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-05-23T04:04:22.296Z",
+              "EditorCaption": " -  [Espa\u00F1ol (M\u00E9xico)] - PNG [640x640, 24 bits, PNG]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VendingMachineState",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\VendingMachineState.csproj",
+              "RelativeDocumentMoniker": "VendingMachineState.csproj",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Documentos\\7mo Cuatri\\EC0160\\VendingMachineState\\VendingMachineState.csproj",
+              "RelativeToolTip": "VendingMachineState.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-23T03:11:10.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
